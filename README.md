@@ -15,6 +15,20 @@ Editor de inventário que roda no navegador. O save é lido localmente e o edito
 
 Abra a aba **! Missões** e clique em um título para ver os dados disponíveis do diário, como objetivo, prazo e recompensa. Nas missões de entrega, o editor indica quando a quantidade pedida está na mochila ou pode ser reunida com os itens dos baús da fazenda. Os detalhes mostram as quantidades e as coordenadas dos baús que contêm o item.
 
+## Desenvolvimento
+
+- `index.html` contém a estrutura da interface.
+- `editor.css` contém os estilos da interface. `editor-fonts.css` contém as fontes incorporadas e suas licenças.
+- `editor.js` contém a lógica do editor. `editor-assets.js` contém os dados do catálogo e os sprites usados offline.
+
+Para testar mudanças, mantenha esses arquivos juntos e abra `index.html` no navegador. Para gerar o HTML único de distribuição, rode no diretório do projeto com o Node.js:
+
+```sh
+node build.cjs
+```
+
+O comando gera `Editor Stardew Valley.html` na mesma pasta, sem instalar dependências. Faça as mudanças nos arquivos-fonte e gere novamente o HTML antes de publicar.
+
 ## Créditos
 
 Stardew Valley e os ícones do jogo são de ConcernedApe. [Stardew Valley Wiki em português](https://pt.stardewvalleywiki.com/Stardew_Valley_Wiki) é a referência dos itens e ícones. As fontes [Pixelify Sans](https://github.com/google/fonts/tree/main/ofl/pixelifysans) e [Roboto](https://fonts.google.com/specimen/Roboto) estão incluídas no HTML com suas licenças SIL Open Font License.

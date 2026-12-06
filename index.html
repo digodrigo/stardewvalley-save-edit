@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor de inventário · Stardew Valley</title>
+<link rel="stylesheet" href="editor-fonts.css">
+<link rel="stylesheet" href="editor.css">
+<main>
+  <header>
+    <h1>Editor de inventário</h1>
+    <p>Stardew Valley · Edite uma cópia do save no seu navegador, sem enviar o arquivo.</p>
+  </header>
+  <section>
+    <h2>Upload do save</h2>
+    <p class="muted">Selecione o arquivo principal do save, que tem o mesmo nome da pasta da fazenda.</p>
+    <label for="file">Arquivo do save</label>
+    <input id="file" type="file">
+    <p id="status" role="status" aria-live="polite"></p>
+  </section>
+  <section id="save-summary" class="save-summary" aria-labelledby="save-summary-title" hidden>
+    <h2 id="save-summary-title">Resumo do save</h2>
+    <dl id="save-facts" class="save-facts"></dl>
+  </section>
+  <div id="editor-tabs" class="editor-tabs" role="tablist" aria-label="Áreas do editor" hidden>
+    <button id="inventory-tab" type="button" role="tab" aria-selected="true" aria-controls="editor"><img class="tab-pack" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAOCAYAAAAbvf3sAAAAnElEQVR4nGNgQAJSzEn/QZiQGIokPhqrBlwYq2LDzD3/nZZ/x8AgcQxNIAGQZMWr/xgYJI5VAzbFMAzX8P8/hAOyFmYaiA3DMFvhznrwEKIB2b0wSWRNcGft2ffsP8w5MIUg/P9/KJwNsx1FA8wEmC2XyyrhpiPLwzXATEcORmQNKH5AjjRkDyP7ByWUSIrp/1AAsgnkPGwYJAcDAAXFPXvvhInrAAAAAElFTkSuQmCC" alt="">Mochila</button>
+    <button id="quest-tab" type="button" role="tab" aria-selected="false" aria-controls="quest-panel" tabindex="-1"><span class="quest-mark" aria-hidden="true">!</span>Missões</button>
+  </div>
+  <div id="editor" class="grid" role="tabpanel" aria-labelledby="inventory-tab" hidden>
+    <section>
+      <h2>Catálogo</h2>
+        <label for="search">Buscar por nome ou ID</label>
+        <input id="search" type="search" placeholder="Ex.: maçã, carvão, barra de irídio">
+        <div id="catalog" class="catalog" aria-label="Itens disponíveis"></div>
+        <p id="result-count" class="muted"></p>
+      <div class="actions">
+        <button id="download" type="button" disabled>Baixar save editado</button>
+        <button id="undo" class="secondary" type="button" disabled>Desfazer última alteração</button>
+      </div>
+    </section>
+    <section>
+      <h2>Mochila</h2>
+      <p id="capacity" class="muted"></p>
+      <form id="form" class="add-panel" aria-label="Adicionar item à mochila">
+        <div class="add-controls">
+          <p id="selected-item"></p>
+          <label for="quantity">Quantidade
+            <input id="quantity" type="number" min="1" max="35964" step="1" value="3" required>
+          </label>
+          <label for="add-quality">Qualidade
+            <select id="add-quality">
+              <option value="0">Normal</option>
+              <option value="1">Prata</option>
+              <option value="2">Ouro</option>
+              <option value="4">Irídio</option>
+            </select>
+          </label>
+          <button id="add" type="submit">Adicionar à cópia</button>
+        </div>
+        <div class="actions">
+          <button id="choose-slot" class="secondary" type="button" aria-pressed="false">Escolher slot</button>
+        </div>
+        <p id="preview" class="muted" aria-live="polite"></p>
+      </form>
+      <div class="bag-frame"><div id="inventory" class="bag-grid" aria-label="Slots da mochila"></div></div>
+      <div class="slot-card">
+      <div id="slot-details" class="slot-details muted" aria-live="polite"></div>
+      <form id="slot-form" class="slot-actions" hidden>
+        <label id="slot-quantity-label" for="slot-quantity">Quantidade
+          <input id="slot-quantity" type="number" min="1" max="999" step="1" value="1" required>
+        </label>
+        <button id="slot-add" type="submit">Aplicar quantidade</button>
+        <button id="slot-remove" class="secondary remove" type="button">Excluir item</button>
+      </form>
+      </div>
+    </section>
+  </div>
+  <section id="quest-panel" class="quest-panel" role="tabpanel" aria-labelledby="quest-tab" hidden>
+    <h2>Missões</h2>
+    <p id="quest-count" class="muted"></p>
+    <div id="quest-list"></div>
+  </section>
+  <p class="muted" style="margin-top:16px">Referência dos ícones: <a href="https://pt.stardewvalleywiki.com/Stardew_Valley_Wiki" target="_blank" rel="noopener noreferrer">Stardew Valley Wiki</a>.</p>
+</main>
+<script src="editor-assets.js"></script>
+<script src="editor.js"></script>
+</html>
