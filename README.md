@@ -11,6 +11,10 @@ Editor de inventário que roda no navegador. O save é lido localmente e o edito
 5. Para editar o que já está na mochila, clique no slot. Em itens empilháveis, o campo abre com a quantidade atual. Digite o novo total e clique em **Aplicar quantidade**. Use **Excluir item** para esvaziar o slot ou **Desfazer última alteração** para reverter uma edição.
 6. Clique em **Baixar save editado**. Para aplicar as alterações no jogo, guarde uma cópia do save original e substitua o arquivo principal pelo exportado. Feche o jogo antes de substituir o arquivo para evitar que a sessão aberta grave por cima da edição. Depois, abra a fazenda novamente.
 
+## Missões
+
+Abra a aba **! Missões** e clique em um título para ver os dados disponíveis do diário, como objetivo, prazo e recompensa. Nas missões de entrega, o editor indica quando a quantidade pedida está na mochila ou pode ser reunida com os itens dos baús da fazenda. Os detalhes mostram as quantidades e as coordenadas dos baús que contêm o item.
+
 ## Créditos
 
 Stardew Valley e os ícones do jogo são de ConcernedApe. [Stardew Valley Wiki em português](https://pt.stardewvalleywiki.com/Stardew_Valley_Wiki) é a referência dos itens e ícones. As fontes [Pixelify Sans](https://github.com/google/fonts/tree/main/ofl/pixelifysans) e [Roboto](https://fonts.google.com/specimen/Roboto) estão incluídas no HTML com suas licenças SIL Open Font License.
