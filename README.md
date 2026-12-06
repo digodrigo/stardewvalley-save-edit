@@ -13,4 +13,4 @@ Editor de inventário que roda no navegador. O save é lido localmente e o edito
 
 ## Créditos
 
-Stardew Valley e os ícones do jogo são de ConcernedApe. [Stardew Valley Wiki em português](https://pt.stardewvalleywiki.com/Stardew_Valley_Wiki) é a referência dos itens e ícones. A fonte [Pixelify Sans](https://github.com/google/fonts/tree/main/ofl/pixelifysans) está incluída no HTML com a licença SIL Open Font License.
+Stardew Valley e os ícones do jogo são de ConcernedApe. [Stardew Valley Wiki em português](https://pt.stardewvalleywiki.com/Stardew_Valley_Wiki) é a referência dos itens e ícones. As fontes [Pixelify Sans](https://github.com/google/fonts/tree/main/ofl/pixelifysans) e [Roboto](https://fonts.google.com/specimen/Roboto) estão incluídas no HTML com suas licenças SIL Open Font License.
