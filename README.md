@@ -1,2 +1,16 @@
-# stardewvalley-save-edit
-Editor de save para o jogo Stardewvalley
+# Editor de Save do Stardew Valley
+
+Editor de inventário que roda no navegador. O save é lido localmente e o editor gera uma cópia com as alterações.
+
+## Como usar
+
+1. Abra [Editor Stardew Valley.html](./Editor%20Stardew%20Valley.html) neste repositório e use **Download raw file**. Abra o HTML baixado no navegador.
+2. Na seção **Upload do save**, selecione o arquivo principal da fazenda. No Windows, abra `%AppData%\StardewValley\Saves` no Explorador e entre na pasta da fazenda. O arquivo principal tem o mesmo nome da pasta.
+3. Confira o **Resumo do save**. Ele mostra o nome do jogador, a fazenda, o dia, a estação, o ano e o dinheiro para ajudar a confirmar que você abriu o arquivo certo.
+4. No **Catálogo**, procure pelo nome ou ID. Acima da **Mochila**, ajuste a quantidade e, quando disponível, a qualidade. O modo automático destaca onde os itens entrarão. Com **Escolher slot**, você pode apontar um espaço vazio ou uma pilha compatível. Clique em **Adicionar à cópia**.
+5. Para editar o que já está na mochila, clique no slot. Em itens empilháveis, o campo abre com a quantidade atual. Digite o novo total e clique em **Aplicar quantidade**. Use **Excluir item** para esvaziar o slot ou **Desfazer última alteração** para reverter uma edição.
+6. Clique em **Baixar save editado**. Para aplicar as alterações no jogo, guarde uma cópia do save original e substitua o arquivo principal pelo exportado. Feche o jogo antes de substituir o arquivo para evitar que a sessão aberta grave por cima da edição. Depois, abra a fazenda novamente.
+
+## Créditos
+
+Stardew Valley e os ícones do jogo são de ConcernedApe. [Stardew Valley Wiki em português](https://pt.stardewvalleywiki.com/Stardew_Valley_Wiki) é a referência dos itens e ícones. A fonte [Pixelify Sans](https://github.com/google/fonts/tree/main/ofl/pixelifysans) está incluída no HTML com a licença SIL Open Font License.
