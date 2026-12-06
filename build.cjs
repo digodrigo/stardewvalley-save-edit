@@ -3,9 +3,10 @@ const path = require("node:path");
 
 const read = name => fs.readFileSync(path.join(__dirname, name), "utf8");
 let page = read("index.html");
+const fontLicenses = read("LICENSE-FONTS.txt");
 
 for (const [tag, content] of [
-  ['<link rel="stylesheet" href="editor-fonts.css">', "<style>\n" + read("editor-fonts.css") + "</style>"],
+  ['<link rel="stylesheet" href="editor-fonts.css">', "<style>\n/*\n" + fontLicenses + "*/\n" + read("editor-fonts.css") + "</style>"],
   ['<link rel="stylesheet" href="editor.css">', "<style>\n" + read("editor.css") + "</style>"],
   ['<script src="editor-assets.js"></script>', "<script>\n" + read("editor-assets.js") + "</script>"],
   ['<script src="editor.js"></script>', "<script>\n" + read("editor.js") + "</script>"]

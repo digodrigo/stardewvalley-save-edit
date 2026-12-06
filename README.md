@@ -4,6 +4,8 @@ Editor de inventário que roda no navegador. O save é lido localmente e o edito
 
 ## Como usar
 
+**Para usar o editor, baixe apenas o HTML e abra com dois cliques.** Ele funciona offline, sem instalar Node.js, abrir o CMD ou iniciar um servidor. O Node.js é usado apenas no desenvolvimento para gerar o HTML único, que já está pronto para download.
+
 1. Abra [Editor Stardew Valley.html](./Editor%20Stardew%20Valley.html) neste repositório e use **Download raw file**. Abra o HTML baixado no navegador.
 2. Na seção **Upload do save**, selecione o arquivo principal da fazenda. No Windows, abra `%AppData%\StardewValley\Saves` no Explorador e entre na pasta da fazenda. O arquivo principal tem o mesmo nome da pasta.
 3. Confira o **Resumo do save**. Ele mostra o nome do jogador, a fazenda, o dia, a estação, o ano e o dinheiro para ajudar a confirmar que você abriu o arquivo certo.
@@ -18,7 +20,7 @@ Abra a aba **! Missões** e clique em um título para ver os dados disponíveis 
 ## Desenvolvimento
 
 - `index.html` contém a estrutura da interface.
-- `editor.css` contém os estilos da interface. `editor-fonts.css` contém as fontes incorporadas e suas licenças.
+- `editor.css` contém os estilos da interface. `editor-fonts.css` contém as fontes incorporadas.
 - `editor.js` contém a lógica do editor. `editor-assets.js` contém os dados do catálogo e os sprites usados offline.
 
 Para testar mudanças, mantenha esses arquivos juntos e abra `index.html` no navegador. Para gerar o HTML único de distribuição, rode no diretório do projeto com o Node.js:
@@ -31,4 +33,4 @@ O comando gera `Editor Stardew Valley.html` na mesma pasta, sem instalar depend�
 
 ## Créditos
 
-Stardew Valley e os ícones do jogo são de ConcernedApe. [Stardew Valley Wiki em português](https://pt.stardewvalleywiki.com/Stardew_Valley_Wiki) é a referência dos itens e ícones. As fontes [Pixelify Sans](https://github.com/google/fonts/tree/main/ofl/pixelifysans) e [Roboto](https://fonts.google.com/specimen/Roboto) estão incluídas no HTML com suas licenças SIL Open Font License.
+Stardew Valley e os ícones do jogo são de ConcernedApe. [Stardew Valley Wiki em português](https://pt.stardewvalleywiki.com/Stardew_Valley_Wiki) é a referência dos itens e ícones. As licenças de [Pixelify Sans](https://github.com/google/fonts/tree/main/ofl/pixelifysans) e [Roboto](https://fonts.google.com/specimen/Roboto) estão em [LICENSE-FONTS.txt](./LICENSE-FONTS.txt). O comando de geração também inclui esses avisos no HTML de distribuição.
